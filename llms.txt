@@ -36,6 +36,7 @@ Selected outcomes from the founder's business and early adopters, in aviation, f
 Articles from HAI Seed: ideas, experiments and lessons from building company AI inside a working business.
 
 - [What I Mean by Company AI](https://haiseed.ai/lab/what-i-mean-by-company-ai/): Not a smarter chat window. A company that keeps what it knows, notices what matters and gets better at its own work. By the founder, Deividas Jurkštas.
+- [Your company AI, made visible.](https://haiseed.ai/lab/your-company-ai-made-visible/): Most of what a company AI does happens when nobody is asking it anything. We built a map to see that work. Then we gave it a soundtrack. By the founder, Deividas Jurkštas.
 - [The Company of 2046: When AI Becomes the Business](https://haiseed.ai/lab/company-of-2046/): A hypothetical morning twenty years from now, and the uncomfortable questions it raises. By the founder, Deividas Jurkštas.
 - [The AI Was Running. The Work Wasn't.](https://haiseed.ai/lab/the-ai-was-running/): What we found when we checked whether our own AI was actually doing its job. By the founder, Deividas Jurkštas.
 - [155 Enquiries. Zero Replies. Stock on the Shelf.](https://haiseed.ai/lab/155-enquiries/): An aviation business had a sales problem it did not know existed. Here is how it surfaced.
